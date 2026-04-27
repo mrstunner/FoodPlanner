@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(npm *)",
+      "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); npm.cmd --version)",
+      "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); cd E:\\\\FoodPlanner; node -e \"require\\('child_process'\\).execSync\\('npx create-next-app@latest . --typescript --tailwind --eslint --app --no-src-dir --yes', {stdio: 'inherit'}\\)\")",
+      "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); Set-Location E:\\\\FoodPlanner\\\\web; cmd /c \"npm.cmd run build > build-output.txt 2>&1\"; Get-Content build-output.txt)",
+      "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); Set-Location E:\\\\FoodPlanner\\\\web; cmd /c \"start cmd /k npm.cmd run dev\")",
+      "PowerShell(Stop-Process *)",
+      "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); Set-Location E:\\\\FoodPlanner\\\\web; cmd /c \"start cmd /k npm.cmd run dev -- --hostname 0.0.0.0\")",
+      "PowerShell(winget install *)",
+      "PowerShell(ngrok config *)",
+      "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); cmd /c \"start cmd /k ngrok http 3000\")",
+      "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); Start-Sleep -Seconds 5; cmd /c \"start cmd /k ngrok http 3000\")",
+      "PowerShell(ngrok update *)",
+      "PowerShell(netstat *)",
+      "WebFetch(domain:ggvucibyraivdgqfuyge.supabase.co)",
+      "WebFetch(domain:employed-repeated-stout.ngrok-free.dev)",
+      "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); Start-Sleep -Seconds 4; cmd /c \"start cmd /k ngrok http 3000\")",
+      "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); Start-Sleep -Seconds 3; cmd /c \"start cmd /k ngrok http 3000\")",
+      "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); $headers = @{ \"apikey\" = \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImdndnVjaWJ5cmFpdmRncWZ1eWdlIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzcyMTkwODQsImV4cCI6MjA5Mjc5NTA4NH0.0TTmTV5TexNbXQXrz93nWd4aQ1o9Jvqj3nrkWxlaXX8\"; \"Authorization\" = \"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImdndnVjaWJ5cmFpdmRncWZ1eWdlIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzcyMTkwODQsImV4cCI6MjA5Mjc5NTA4NH0.0TTmTV5TexNbXQXrz93nWd4aQ1o9Jvqj3nrkWxlaXX8\" }; $r = Invoke-WebRequest -Uri \"https://ggvucibyraivdgqfuyge.supabase.co/rest/v1/meals?select=id&limit=1\" -Headers $headers -ErrorAction SilentlyContinue; Write-Host \"Status: $\\($r.StatusCode\\)\"; Write-Host \"Body: $\\($r.Content\\)\")",
+      "PowerShell($env:PATH)",
+      "PowerShell(npm run *)",
+      "PowerShell($env:PATH += \";C:\\\\Program Files\\\\nodejs\"; cd E:\\\\FoodPlanner\\\\web; & \"C:\\\\Program Files\\\\nodejs\\\\node.exe\" \"C:\\\\Program Files\\\\nodejs\\\\node_modules\\\\npm\\\\bin\\\\npm-cli.js\" run dev)",
+      "PowerShell(Start-Process -FilePath \"ngrok\" -ArgumentList \"http 3000\" -WindowStyle Hidden; Start-Sleep -Seconds 4; try { Invoke-RestMethod \"http://localhost:4040/api/tunnels\" | ConvertTo-Json -Depth 5 } catch { \"ngrok API not ready: $_\" })",
+      "PowerShell(cd E:\\\\FoodPlanner\\\\web; Start-Process powershell -ArgumentList \"-NoExit\", \"-Command\", \"npm run dev\" -WindowStyle Normal)",
+      "PowerShell(Start-Process powershell -ArgumentList \"-NoExit\", \"-Command\", \"ngrok http 3000\" -WindowStyle Normal)",
+      "PowerShell(Start-Process cmd -ArgumentList \"/k\", \"cd /d E:\\\\FoodPlanner\\\\web && npm run dev\" -WindowStyle Normal)",
+      "PowerShell(Invoke-RestMethod -Uri \"http://localhost:4040/api/tunnels\" | ConvertTo-Json -Depth 5)",
+      "PowerShell($response = Invoke-WebRequest -Uri \"https://employed-repeated-stout.ngrok-free.dev/auth\" -Headers @{\"ngrok-skip-browser-warning\"=\"true\"} -UseBasicParsing; $response.Headers | ConvertTo-Json)",
+      "PowerShell(winget *)",
+      "PowerShell(git *)"
+    ]
+  }
+}
